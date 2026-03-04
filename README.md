@@ -1,1 +1,2 @@
 # githudtest
+ลองเทศใช้ git
